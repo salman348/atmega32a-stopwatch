@@ -1,0 +1,6 @@
+*.elf
+*.hex
+*.o
+*.map
+Debug/
+Release/
